@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 19.99,
+      "in_stock": true
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 89.99,
+      "in_stock": true
+    },
+    {
+      "id": 3,
+      "name": "USB-C Hub",
+      "price": 34.50,
+      "in_stock": false
+    }
+  ]
+}
